@@ -1,6 +1,6 @@
-#HARDWARE-DIGITAL
+#HARDWARE-DIGITAL#
 
-###1. 4 bit adder using basic gates
+###1. 4 bit adder using basic gates###
 
 Built using the logical expression for a **full adder**:
 **SUM**=A **XOR** B **XOR** C
