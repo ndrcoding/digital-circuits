@@ -69,6 +69,9 @@ when control inputs=
 
 <img width="1167" height="826" alt="image" src="https://github.com/user-attachments/assets/49723c58-2ca2-4733-ba9c-0e61348ee613" />
 
+
+**The test table is given below to downnload**
+
 [main.txt](https://github.com/user-attachments/files/37084336/main.txt)
 
 
