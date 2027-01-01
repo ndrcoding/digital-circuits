@@ -1,6 +1,6 @@
 # HARDWARE-DIGITAL
 
-## 1. 4 bit adder using basic gates
+## 1.TASK 1:  4 bit adder using basic gates using logisim evolution
 
 Built using the logical expression for a **full adder:-**
 
@@ -49,3 +49,28 @@ To understand input and output LEDs are given.
 
 **sum**=1110
 **cout**=1
+
+
+## 2.TASK 2: Simple ALU using basic gates using logisim
+
+The 4 bit **SUM, SUB, AND, OR, XOR**operations are selected using 3 bit input control inputs. Also a **zero flag** added when the output is **0000**
+
+when control inputs=
+
+**000** - Select **ADD**
+
+**001** - Select **SUB**
+
+**010** - Select **AND**
+
+**011** - Select **OR**
+
+**100** - Select **XOR**
+
+<img width="1167" height="826" alt="image" src="https://github.com/user-attachments/assets/49723c58-2ca2-4733-ba9c-0e61348ee613" />
+
+[main.txt](https://github.com/user-attachments/files/37084336/main.txt)
+
+
+
+
